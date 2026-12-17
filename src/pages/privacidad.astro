@@ -26,16 +26,15 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
             Cuando entra una oferta de viaje, el servicio de accesibilidad puede
             <strong>sacar una foto de la pantalla</strong> y leerla
             <strong>dentro de tu teléfono</strong>, sin guardar ni mandar la
-            imagen. Hoy esa ayuda <strong>está en pruebas</strong> y solo
-            funciona en las cuentas de administrador; en las demás no saca
-            ninguna foto de ofertas.
+            imagen. Es parte de Pro, con el asistente de rentabilidad
+            encendido; sin Pro no saca ninguna foto de ofertas.
           </li>
           <li>
             <strong>En DiDi, el servicio saca fotos de la pantalla de DiDi</strong>
             (y solo de DiDi) para leer el total del día y el cobro en efectivo.
             Se leen <strong>dentro de tu teléfono</strong> y no se guardan ni se
-            mandan. Es parte de Pro, con la lectura automática encendida. Aparte
-            queda «leer DiDi» como respaldo manual.
+            mandan. Es parte de Pro, con la lectura automática encendida. La app
+            <strong>no graba la pantalla</strong> ni pide ese permiso de Android.
           </li>
           <li>
             Con el turno abierto y Pro, la app consulta tu
@@ -79,7 +78,7 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
           <li><a href="#responsable">Quién responde por esto</a></li>
           <li><a href="#que-recoge">Qué datos recoge la app</a></li>
           <li><a href="#pantalla">Lectura de pantalla (accesibilidad)</a></li>
-          <li><a href="#captura">Capturas de pantalla: DiDi y las ofertas</a></li>
+          <li><a href="#captura">Fotos de la pantalla: DiDi y las ofertas</a></li>
           <li><a href="#ubicacion">Ubicación</a></li>
           <li><a href="#diagnostico">Registro de diagnóstico</a></li>
           <li><a href="#cedula">Cédula o DIMEX</a></li>
@@ -359,9 +358,9 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
           banca, ni las redes sociales.
         </li>
         <li>
-          No graba la pantalla ni guarda imágenes. Las fotos (las de DiDi, la de
-          las ofertas de viaje cuando esté encendida y la de «leer DiDi») las
-          explica la sección 4 y se leen dentro del teléfono.
+          No graba la pantalla ni guarda imágenes. Las fotos (las de DiDi y las
+          de las ofertas de viaje, con el asistente de rentabilidad encendido)
+          las explica la sección 4 y se leen dentro del teléfono.
         </li>
       </ul>
 
@@ -374,10 +373,12 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
         <a href="/accesibilidad">permiso de accesibilidad</a>.
       </p>
 
-      <h2 id="captura">4. Capturas de pantalla</h2>
+      <h2 id="captura">4. Fotos de la pantalla</h2>
       <p>
-        Hay tres mecanismos que leen una imagen de la pantalla. Los tres leen
-        dentro de tu teléfono y ninguno guarda la imagen.
+        Hay dos usos del servicio de accesibilidad que leen una imagen de la
+        pantalla. Los dos leen dentro de tu teléfono y ninguno guarda la imagen.
+        La app <strong>no graba la pantalla</strong> ni pide el permiso de
+        Android para grabarla o compartirla.
       </p>
 
       <h3 id="didi">4.1 Las fotos de la pantalla de DiDi</h3>
@@ -426,8 +427,8 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
       <h3 id="ofertas">4.2 La foto de las ofertas de viaje</h3>
       <p>
         Es otra parte del servicio de accesibilidad que saca fotos de la
-        pantalla. Hoy está en pruebas y solo funciona en las cuentas de
-        administrador. Funciona así:
+        pantalla. Es parte de Pro y se llama «asistente de rentabilidad».
+        Funciona así:
       </p>
       <ul>
         <li>
@@ -436,29 +437,27 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
           viaje, y las opciones para subir el precio. Con eso, encima de la
           oferta sale una pastilla con lo que te quedaría por hora después de
           la comisión, la gasolina, el mantenimiento y lo que cuesta el carro,
-          y si no llega a tu meta, cuánto pedir para llegar.
+          y por kilómetro, y si no llega a tu meta, cuánto pedir para llegar.
         </li>
         <li>
-          <strong>Hoy está en pruebas.</strong> Solo funciona en las cuentas de
-          administrador. En las demás aparece en gris, con el texto «Pronto
-          disponible, actualmente en pruebas», y el servicio no saca ninguna
-          foto de ofertas.
+          <strong>Solo con Pro.</strong> Sin Pro aparece en gris, con el texto
+          «Es del plan Pro», y el servicio no saca ninguna foto de ofertas.
         </li>
         <li>
           <strong>Por qué con foto.</strong> Uber y DiDi dibujan la tarjeta de la
-          oferta como una imagen, sin texto que se pueda leer por accesibilidad.
-          En InDrive la mayor parte sí se lee como texto.
+          oferta casi siempre como una imagen, sin texto que se pueda leer por
+          accesibilidad, y a veces InDrive también.
         </li>
         <li>
           <strong>Cuándo pasa.</strong> Solo cuando Uber, DiDi o InDrive ponen en
-          pantalla lo que parece una oferta de viaje, también el Radar de viajes
-          de Uber y la lista de solicitudes de DiDi. Son dos fotos, con algo más
-          de un segundo de diferencia, porque la tarjeta entra animada. Mientras
-          la pastilla está en pantalla, se saca una foto cada dos segundos y
-          medio para ver si la oferta sigue ahí, por 45 segundos como mucho. En
-          InDrive, si el mapa todavía no muestra los minutos y los kilómetros,
-          se prueban hasta cuatro fotos más. Funciona en Android 11 o más nuevo,
-          y no pide un permiso aparte ni muestra el aviso de «grabando».
+          pantalla lo que parece una oferta de viaje, también cuando la ponen
+          encima de otra app (Waze, por ejemplo), el Radar de viajes de Uber y
+          la lista de solicitudes de DiDi. Son unas pocas fotos seguidas, porque
+          la tarjeta entra animada, y unas más si todavía no se ve entera.
+          Mientras la pastilla está en pantalla, se saca una foto cada pocos
+          segundos para ver si la oferta sigue ahí, por 45 segundos como mucho.
+          Funciona en Android 11 o más nuevo, y no pide un permiso aparte ni
+          muestra el aviso de «grabando».
         </li>
         <li>
           <strong>Dentro de tu teléfono.</strong> El reconocimiento de texto lo
@@ -477,8 +476,8 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
           menos que vos lo mandés con «Enviar diagnóstico».
         </li>
         <li>
-          <strong>Se apaga</strong> con su propio interruptor, «Asistente de
-          ofertas de viaje», en Configuración &gt; Lectura automática, y también
+          <strong>Se apaga</strong> con su propio interruptor, «Asistente
+          encendido», en Configuración &gt; Asistente de rentabilidad, y también
           apagando el permiso de accesibilidad en los ajustes de Android.
         </li>
         <li>
@@ -488,43 +487,12 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
         </li>
       </ul>
 
-      <h3>4.3 El respaldo manual: «leer DiDi»</h3>
+      <h3>4.3 Sin accesibilidad, a mano</h3>
       <p>
-        Si la lectura automática de DiDi no agarró el monto, queda este
-        respaldo: una captura de pantalla que pedís vos, que es un mecanismo
-        aparte y funciona así:
-      </p>
-      <ul>
-        <li>
-          <strong>Solo cuando vos la pedís.</strong> Pasa cuando tocás «leer
-          DiDi». Android te pide permiso para capturar la pantalla.
-        </li>
-        <li>
-          <strong>Qué hace.</strong> Mientras está activa, la app mira la
-          pantalla cada 1,5 segundos y lee el monto con reconocimiento de
-          texto.
-        </li>
-        <li>
-          <strong>Dentro de tu teléfono.</strong> El reconocimiento de texto lo
-          hace Google ML Kit en el propio aparato. La imagen no se envía a
-          ningún servidor ni a ningún tercero.
-        </li>
-        <li>
-          <strong>Se detiene sola.</strong> Apenas encuentra el monto, o a los
-          25 segundos si no lo encuentra.
-        </li>
-        <li>
-          <strong>No guarda las imágenes.</strong> Lo único que queda es el
-          monto leído.
-        </li>
-        <li>
-          <strong>Se nota.</strong> Mientras corre ves una notificación con el
-          botón «Detener ahora».
-        </li>
-      </ul>
-      <p>
-        Si no querés usarla, no toqués «leer DiDi». Con la lectura automática
-        apagada, anotás ese monto a mano.
+        Antes había un respaldo manual, «leer DiDi», que grababa la pantalla
+        con el permiso de Android. Se quitó en diciembre de 2026: la app ya no
+        pide ese permiso. Si tenés la lectura automática apagada, el total de
+        DiDi lo escribís vos en Registros.
       </p>
 
       <h2 id="ubicacion">5. Ubicación</h2>
@@ -915,13 +883,8 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
           <tbody role="rowgroup">
             <tr role="row">
               <td role="cell" data-label="Permiso">Accesibilidad</td>
-              <td role="cell" data-label="Para qué">Leer el monto y el estado del viaje en Uber, DiDi e InDrive, incluidas las fotos de la pantalla de DiDi, y la foto de las ofertas de viaje (hoy en pruebas, solo en cuentas de administrador).</td>
+              <td role="cell" data-label="Para qué">Leer el monto y el estado del viaje en Uber, DiDi e InDrive, incluidas las fotos de la pantalla de DiDi, y la foto de las ofertas de viaje (con Pro y el asistente de rentabilidad encendido).</td>
               <td role="cell" data-label="Si lo apagás">Las ganancias se anotan a mano.</td>
-            </tr>
-            <tr role="row">
-              <td role="cell" data-label="Permiso">Captura de pantalla</td>
-              <td role="cell" data-label="Para qué">Leer el monto de DiDi cuando tocás «leer DiDi», el respaldo manual.</td>
-              <td role="cell" data-label="Si lo apagás">El monto de DiDi se anota a mano.</td>
             </tr>
             <tr role="row">
               <td role="cell" data-label="Permiso">Ubicación en segundo plano</td>

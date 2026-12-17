@@ -38,9 +38,9 @@ import { sitio, paquetesLeidos } from '../config/site';
           </li>
           <li>
             Cuando entra una oferta de viaje, el servicio también puede sacar
-            una foto de la pantalla para leerla, igual de privada. Esa ayuda hoy
-            <strong>está en pruebas</strong> y solo funciona en las cuentas de
-            administrador: en las demás no saca ninguna foto de ofertas.
+            una foto de la pantalla para leerla, igual de privada. Es el
+            <strong>asistente de rentabilidad</strong>, parte de Pro: sin Pro no
+            saca ninguna foto de ofertas.
           </li>
           <li>
             Lo podés apagar cuando querás. La app sigue funcionando y anotás
@@ -129,7 +129,7 @@ import { sitio, paquetesLeidos } from '../config/site';
         <strong>El monto de DiDi es la excepción.</strong> Las pantallas de
         ganancias de DiDi no muestran su texto, así que ese monto no se lee como
         texto: sale de las fotos de la pantalla de DiDi que se explican en la
-        sección siguiente (y, como respaldo, de «leer DiDi»).
+        sección siguiente. Sin la lectura automática, lo escribís vos.
       </p>
       <p>
         Saber de cuál de las tres aplicaciones viene el viaje, y en qué estado
@@ -188,17 +188,13 @@ import { sitio, paquetesLeidos } from '../config/site';
           configuración de Neto Smart, o quitando el permiso de accesibilidad en
           los ajustes de Android.
         </li>
-        <li>
-          <strong>«Leer DiDi» sigue existiendo</strong> como respaldo manual,
-          explicado más abajo.
-        </li>
       </ul>
 
       <h2 id="ofertas">La foto de las ofertas de viaje</h2>
       <p>
         Además de las fotos de DiDi, esta es otra parte del servicio de
-        accesibilidad que saca fotos de la pantalla. Hoy está en pruebas y solo
-        funciona en las cuentas de administrador.
+        accesibilidad que saca fotos de la pantalla. Es parte de Pro y se llama
+        «asistente de rentabilidad».
       </p>
       <ul>
         <li>
@@ -207,29 +203,27 @@ import { sitio, paquetesLeidos } from '../config/site';
           viaje, y las opciones para subir el precio. Con eso, encima de la
           oferta sale una pastilla con lo que te quedaría por hora después de
           la comisión, la gasolina, el mantenimiento y lo que cuesta el carro,
-          y si no llega a tu meta, cuánto pedir para llegar.
+          y por kilómetro, y si no llega a tu meta, cuánto pedir para llegar.
         </li>
         <li>
-          <strong>Hoy está en pruebas:</strong> solo funciona en las cuentas de
-          administrador. En las demás aparece en gris, con el texto «Pronto
-          disponible, actualmente en pruebas», y el servicio no saca ninguna
-          foto de ofertas.
+          <strong>Solo con Pro:</strong> sin Pro aparece en gris, con el texto
+          «Es del plan Pro», y el servicio no saca ninguna foto de ofertas.
         </li>
         <li>
           <strong>Por qué con foto:</strong> Uber y DiDi dibujan la tarjeta de la
-          oferta como una imagen, sin texto que se pueda leer por accesibilidad.
-          En InDrive la mayor parte sí se lee como texto.
+          oferta casi siempre como una imagen, sin texto que se pueda leer por
+          accesibilidad, y a veces InDrive también.
         </li>
         <li>
           <strong>Cuándo pasa:</strong> solo cuando Uber, DiDi o InDrive ponen en
-          pantalla lo que parece una oferta de viaje, también el Radar de viajes
-          de Uber y la lista de solicitudes de DiDi. Son dos fotos, con algo más
-          de un segundo de diferencia, porque la tarjeta entra animada. Mientras
-          la pastilla está en pantalla, se saca una foto cada dos segundos y
-          medio para ver si la oferta sigue ahí, por 45 segundos como mucho. En
-          InDrive, si el mapa todavía no muestra los minutos y los kilómetros,
-          se prueban hasta cuatro fotos más. Funciona en Android 11 o más nuevo,
-          y no pide un permiso aparte ni muestra el aviso de «grabando».
+          pantalla lo que parece una oferta de viaje, también cuando la ponen
+          encima de otra app (Waze, por ejemplo), el Radar de viajes de Uber y
+          la lista de solicitudes de DiDi. Son unas pocas fotos seguidas, porque
+          la tarjeta entra animada, y unas más si todavía no se ve entera.
+          Mientras la pastilla está en pantalla, se saca una foto cada pocos
+          segundos para ver si la oferta sigue ahí, por 45 segundos como mucho.
+          Funciona en Android 11 o más nuevo, y no pide un permiso aparte ni
+          muestra el aviso de «grabando».
         </li>
         <li>
           <strong>Dónde se lee:</strong> dentro de tu teléfono, con Google ML
@@ -248,7 +242,7 @@ import { sitio, paquetesLeidos } from '../config/site';
         </li>
         <li>
           <strong>Cómo se apaga:</strong> con su propio interruptor, «Asistente
-          de ofertas de viaje», en Configuración &gt; Lectura automática, y
+          encendido», en Configuración &gt; Asistente de rentabilidad, y
           también apagando el permiso de accesibilidad en los ajustes de Android.
         </li>
         <li>
@@ -258,38 +252,13 @@ import { sitio, paquetesLeidos } from '../config/site';
         </li>
       </ul>
 
-      <h2 id="captura">El respaldo manual: «leer DiDi» (no es accesibilidad)</h2>
+      <h2 id="captura">La app no graba la pantalla</h2>
       <p>
-        Si la lectura automática de DiDi no agarró el monto, queda este respaldo.
-        Es aparte del permiso de accesibilidad y funciona distinto, así que se
-        explica por separado.
+        Antes había un respaldo manual, «leer DiDi», que grababa la pantalla con
+        el permiso de Android. Se quitó en diciembre de 2026: Neto Smart ya no
+        pide ese permiso. Todas las fotos de la pantalla son las del servicio de
+        accesibilidad que se explican arriba.
       </p>
-      <ul>
-        <li>
-          <strong>Cuándo pasa:</strong> solo cuando vos tocás «leer DiDi».
-          Entonces Android te pide permiso para capturar la pantalla.
-        </li>
-        <li>
-          <strong>Qué hace:</strong> mientras está activa, la app mira la
-          pantalla cada 1,5 segundos y lee el monto con reconocimiento de texto.
-        </li>
-        <li>
-          <strong>Dónde se lee:</strong> dentro de tu teléfono, con Google ML
-          Kit. La imagen no se manda a ningún servidor ni a ningún tercero.
-        </li>
-        <li>
-          <strong>Cuánto dura:</strong> se detiene sola apenas encuentra el
-          monto, o a los 25 segundos si no lo encuentra.
-        </li>
-        <li>
-          <strong>Qué guarda:</strong> no guarda las imágenes. Lo único que
-          queda es el monto leído.
-        </li>
-        <li>
-          <strong>Cómo la ves:</strong> mientras corre hay una notificación con
-          el botón «Detener ahora».
-        </li>
-      </ul>
 
       <h2>Qué no hace</h2>
       <ul class="marcas no">
@@ -305,9 +274,9 @@ import { sitio, paquetesLeidos } from '../config/site';
           app.
         </li>
         <li>
-          No graba la pantalla ni guarda imágenes. Las fotos (las de DiDi, la de
-          las ofertas cuando esté encendida y la de «leer DiDi») se leen dentro
-          del teléfono.
+          No graba la pantalla ni guarda imágenes. Las fotos (las de DiDi y las
+          de las ofertas, con el asistente encendido) se leen dentro del
+          teléfono.
         </li>
         <li>
           No manda a ningún servidor el texto que lee. Lo que sale de esa
@@ -342,9 +311,8 @@ import { sitio, paquetesLeidos } from '../config/site';
         Con el permiso apagado, la app sigue haciendo todo lo demás: turnos,
         gasolina, peajes, apartados, mantenimiento y el cálculo del neto. Lo
         único que cambia es que las ganancias las anotás vos al final de cada
-        viaje o al cerrar el turno. Las fotos de DiDi se apagan junto con la lectura
-        automática, y «leer DiDi» se apaga sola: si no querés usarlo, no lo
-        toqués.
+        viaje o al cerrar el turno. Las fotos de DiDi y de las ofertas se apagan
+        junto con la lectura automática.
       </p>
 
       <p class="espacio">

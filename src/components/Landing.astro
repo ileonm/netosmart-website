@@ -137,11 +137,11 @@ import { ejemplo, neto, porHora } from '../config/ejemplo';
     <h2>Lo que hace</h2>
     <div class="rejilla tres">
       <div class="tarjeta destacada ancha">
-        <div class="etiquetas"><span class="etiqueta">Pronto</span></div>
+        <div class="etiquetas"><span class="etiqueta">Solo acá</span><span class="etiqueta premium">Pro</span></div>
         <div class="icono-caja"><Icono nombre="volante" /></div>
         <h3>Te dice si el viaje te conviene</h3>
         <p>
-          Cuando te entra una oferta en Uber, DiDi o InDrive, sale encima una pastilla con lo que te quedaría por hora después de la comisión, la gasolina, el mantenimiento y lo que cuesta el carro. Si no llega a tu meta, te dice cuánto pedir: en DiDi, qué opción tocar o qué poner en «Poné tu precio»; en InDrive, qué oferta hacer. Nunca acepta ni rechaza nada: solo sugiere. Ya lo estamos probando en la calle.
+          Cuando te entra una oferta en Uber, DiDi o InDrive, sale encima una pastilla con lo que te quedaría por hora y por km después de la comisión, la gasolina, el mantenimiento y lo que cuesta el carro, en verde, amarillo o rojo según tu meta. Si no llega, te dice cuánto pedir: en DiDi, qué opción tocar o qué poner en «Poné tu precio»; en InDrive, qué oferta hacer. Si InDrive dibuja un peaje en la ruta, lo resta. Funciona también cuando la oferta entra encima de Waze o en medio de otro viaje. Nunca acepta ni rechaza nada: solo sugiere.
         </p>
       </div>
       <div class="tarjeta destacada">
@@ -218,7 +218,7 @@ import { ejemplo, neto, porHora } from '../config/ejemplo';
         <div class="icono-caja"><Icono nombre="barras" /></div>
         <h3>Tu semana contra la anterior</h3>
         <p>
-          Reportes completos: tu semana contra la anterior, y cualquier rango de fechas que querás revisar. El mes se ve semana por semana, y el año (y «Todo») mes por mes, con el neto de cada uno. También ves los kilómetros recorridos con el turno abierto, por día, mes y año. El neto de hoy, de la semana y del mes lo ves siempre, también en el plan gratis.
+          Reportes completos: tu semana contra la anterior, y cualquier rango de fechas que querás revisar. El mes se ve semana por semana, y el año (y «Todo») mes por mes, con el neto de cada uno. Ves el neto por km contra tu meta, el horario de tus turnos (una barra por turno, de 00 a 24) y cada día contra la meta que tenías ese día. Los kilómetros recorridos con el turno abierto, por día, mes y año. Y el reporte se comparte en PDF por WhatsApp o correo. El neto de hoy, de la semana y del mes lo ves siempre, también en el plan gratis.
         </p>
       </div>
       <div class="tarjeta">
@@ -240,7 +240,7 @@ import { ejemplo, neto, porHora } from '../config/ejemplo';
         <div class="icono-caja"><Icono nombre="turno" /></div>
         <h3>Tiempo en viaje y tiempo esperando</h3>
         <p>
-          En Hoy ves cuánto de tu turno fue con un viaje y cuánto esperando, y cuánto te salió la hora contando solo el tiempo en viaje. Cada viaje cuenta desde que lo aceptás, también el camino a recoger, y si se cancela, desde ahí vuelve a ser espera. Así sabés si lo que te baja el número es la espera entre viajes.
+          En Hoy ves cuánto de tu turno fue con un viaje y cuánto esperando, y cuántos km anduviste sin viaje, y cuánto te salió la hora contando solo el tiempo en viaje. Cada viaje cuenta desde que lo aceptás, también el camino a recoger, y si se cancela, desde ahí vuelve a ser espera. En Reportes, el tiempo muerto tiene su propia tarjeta. Así sabés si lo que te baja el número es la espera entre viajes.
         </p>
       </div>
       <div class="tarjeta">
@@ -254,7 +254,21 @@ import { ejemplo, neto, porHora } from '../config/ejemplo';
         <div class="icono-caja"><Icono nombre="neto" /></div>
         <h3>Lo que el carro te cuesta aunque no lo veás</h3>
         <p>
-          El seguro, el marchamo y la cuota del carro, si lo estás pagando, se reparten entre los días que trabajás. Los días que no trabajás no cargan nada. Tu neto se ve más bajo, pero es el de verdad, y en Hoy ves también cuánto te quedó en la bolsa sin contarlos.
+          El seguro, el marchamo, la revisión técnica y la cuota del carro, si lo estás pagando, se reparten entre los días que trabajás. El marchamo y la revisión se anotan con el total de la hoja, paso a paso, y lo que pagaste con tarjeta o a tasa 0 se aparta de a poco cada semana. Los días que no trabajás no cargan nada. Tu neto se ve más bajo, pero es el de verdad, y en Hoy ves también cuánto te quedó en la bolsa sin contarlos.
+        </p>
+      </div>
+      <div class="tarjeta">
+        <div class="icono-caja"><Icono nombre="neto" /></div>
+        <h3>La gasolina al precio de hoy</h3>
+        <p>
+          Cuando RECOPE cambia el precio de los combustibles, la app usa el nuevo el mismo día que rige, sin que hagás nada. En Hoy, al lado de la fecha, tenés los precios vigentes, en ámbar cuando cambiaron. Y si echaste gasolina con el turno cerrado, lo anotás igual: el nivel queda para el próximo turno.
+        </p>
+      </div>
+      <div class="tarjeta">
+        <div class="icono-caja"><Icono nombre="ojo" /></div>
+        <h3>En español o en inglés, claro u oscuro</h3>
+        <p>
+          Toda la app, también las pastillas y los avisos, se puede usar en español o en inglés, y en modo claro, oscuro o como tu teléfono. Al empezar hay un manual rápido, y queda en Configuración, Ayuda.
         </p>
       </div>
     </div>
@@ -421,7 +435,7 @@ import { ejemplo, neto, porHora } from '../config/ejemplo';
   (sitio.urlFacebook || sitio.urlInstagram) && (
     <section class="seguinos">
       <div class="envoltura angosto">
-        <p>Seguinos para ver cómo va el asistente de ofertas</p>
+        <p>Seguinos para ver lo nuevo de Neto Smart</p>
         <div class="seguinos-botones">
           {sitio.urlFacebook && (
             <a
@@ -508,11 +522,11 @@ import { ejemplo, neto, porHora } from '../config/ejemplo';
         </p>
       </div>
       <div class="tarjeta">
-        <h3>Está en pruebas de calle</h3>
+        <h3>Hecha en la calle</h3>
         <p>
-          Hoy la usa un conductor activo en San José, todos los días, y está en
-          prueba cerrada en Google Play. No te vamos a decir que tiene miles de
-          usuarios, porque todavía no los tiene.
+          La usa todos los días un conductor activo en San José, y cada versión
+          sale de lo que le pasó en sus turnos. No te vamos a decir que tiene
+          miles de usuarios, porque todavía no los tiene.
         </p>
       </div>
     </div>

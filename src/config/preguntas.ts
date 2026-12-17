@@ -58,7 +58,7 @@ export const preguntas: Pregunta[] = [
     pregunta: '¿Por qué saca fotos de la pantalla de DiDi?',
     respuesta: [
       'DiDi no muestra su monto como texto, así que no se puede leer de otra forma. Con Pro y la lectura automática encendida, el servicio de accesibilidad saca fotos de la pantalla de DiDi (y solo de DiDi) cuando DiDi cambia de pantalla, sobre todo después de un viaje. De ahí lee el total del día y el cobro en efectivo, para anotarlos solo y preguntarte por el vuelto. Todo se lee <strong>dentro de tu teléfono</strong> (Google ML Kit): las fotos no se guardan ni se mandan a ningún lado.',
-      'Se apaga apagando la lectura automática. «Leer DiDi» queda como respaldo por si no lo agarró. <a href="/privacidad#captura">Los detalles están en la política</a>.',
+      'Se apaga apagando la lectura automática. Si no agarró el total, en Registros tocá DiDi y la app te lleva a DiDi para leerlo otra vez. La app no graba la pantalla. <a href="/privacidad#captura">Los detalles están en la política</a>.',
     ],
   },
   {
