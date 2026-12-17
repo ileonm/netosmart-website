@@ -72,7 +72,7 @@ export const preguntas: Pregunta[] = [
     pregunta: '¿Quién me contesta por WhatsApp?',
     respuesta: [
       'Primero el asistente automático de Neto Smart, que conoce la app y contesta a cualquier hora. Isaac, que hizo la app, lee todos los chats y contesta en persona lo que el asistente no puede resolver: cobros, pagos, suscripciones o algo de tu cuenta.',
-      'El asistente no ve tu cuenta ni puede cambiar nada, y nunca te va a pedir contraseñas ni códigos. <a href="/privacidad#whatsapp">Cómo se tratan esos mensajes</a>.',
+      'El asistente no ve tu cuenta ni puede cambiar nada, y nunca te va a pedir contraseñas ni códigos. El número es solo para mensajes de texto: no recibe llamadas. <a href="/privacidad#whatsapp">Cómo se tratan esos mensajes</a>.',
     ],
   },
   {
