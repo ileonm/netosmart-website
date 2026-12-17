@@ -69,6 +69,13 @@ export const preguntas: Pregunta[] = [
     ],
   },
   {
+    pregunta: '¿Quién me contesta por WhatsApp?',
+    respuesta: [
+      'Primero el asistente automático de Neto Smart, que conoce la app y contesta a cualquier hora. Isaac, que hizo la app, lee todos los chats y contesta en persona lo que el asistente no puede resolver: cobros, pagos, suscripciones o algo de tu cuenta.',
+      'El asistente no ve tu cuenta ni puede cambiar nada, y nunca te va a pedir contraseñas ni códigos. <a href="/privacidad#whatsapp">Cómo se tratan esos mensajes</a>.',
+    ],
+  },
+  {
     pregunta: '¿Usa mi ubicación todo el tiempo? ¿Me gasta la batería?',
     respuesta: [
       'Con el turno abierto y Pro, la app mira el GPS más seguido para darse cuenta de que cruzaste una caseta: una posición por segundo cuando estás cerca de una, una cada diez segundos cuando estás lejos. Mientras tanto ves una notificación fija que dice «Neto Smart está atento a los peajes». Al cerrar el turno, se apaga.',

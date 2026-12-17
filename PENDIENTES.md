@@ -9,6 +9,17 @@ que la app esté en Google Play para todo el público.
 
 ---
 
+## El asistente de WhatsApp (rama `claude/whatsapp-agente`, 17-dic)
+
+El sitio ya está listo para cuando arranque el asistente automático del
+WhatsApp de soporte: privacidad (2.8 y la tabla de servicios, con Meta y
+Anthropic), soporte y una pregunta frecuente nueva. **Está en una rama aparte
+y no sale en netosmart.com** hasta que el asistente esté contestando de
+verdad. Ese día se junta con la rama principal y se cambia `fechaLegal` en
+`src/config/site.ts`.
+
+---
+
 ## Bloquea el lanzamiento
 
 ### 1. La ficha de Google Play tiene que estar viva

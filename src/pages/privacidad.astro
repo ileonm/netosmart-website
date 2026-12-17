@@ -270,6 +270,28 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
         junto con tu cuenta.
       </p>
 
+      <h3 id="whatsapp">2.8 Lo que nos escribís por WhatsApp</h3>
+      <p>
+        Si escribís al WhatsApp de soporte, primero te contesta el
+        <strong>asistente automático de Neto Smart</strong>, que conoce la app.
+        Isaac lee todos los chats y contesta en persona lo que el asistente no
+        puede resolver. De cada conversación se guarda:
+      </p>
+      <ul>
+        <li>tu número de WhatsApp y el nombre de tu perfil de WhatsApp;</li>
+        <li>los mensajes de texto, los tuyos y las respuestas.</li>
+      </ul>
+      <p>
+        Para escribir cada respuesta, el asistente le manda a Anthropic (Claude)
+        los últimos mensajes de esa conversación, y nada más: no ve tu cuenta de
+        la app, tus registros ni tus pagos, y no puede cambiar nada de tu
+        cuenta. Nunca te va a pedir contraseñas, códigos de verificación ni
+        datos de tarjeta. Los mensajes viajan por WhatsApp, de Meta, que los
+        trata según sus propias políticas. Si querés que borremos esa
+        conversación, pedilo por correo a la dirección de la
+        <a href="#contacto">sección 17</a>.
+      </p>
+
       <h2 id="pantalla">3. Lectura de pantalla (servicio de accesibilidad)</h2>
       <p>
         Neto Smart usa un servicio de accesibilidad de Android
@@ -700,7 +722,17 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
               </td>
               <td role="cell" data-label="Qué recibe">
                 De tu cuenta, solo marca, modelo, año y tipo de energía del carro
-                que buscás. Ningún dato personal.
+                que buscás. Ningún dato personal. Si escribís al WhatsApp de
+                soporte, también los últimos mensajes de esa conversación, para
+                que el asistente te conteste (<a href="#whatsapp">2.8</a>).
+              </td>
+            </tr>
+            <tr role="row">
+              <td role="cell" data-label="Servicio">Meta (WhatsApp)</td>
+              <td role="cell" data-label="Para qué">El chat de soporte por WhatsApp.</td>
+              <td role="cell" data-label="Qué recibe">
+                Tu número, tu perfil de WhatsApp y los mensajes de ese chat. Solo
+                si nos escribís por WhatsApp.
               </td>
             </tr>
             <tr role="row">
@@ -974,7 +1006,8 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
           <p>
             Para ayuda con la app (no para pedir tus datos ni el borrado de la
             cuenta, que van por correo), también hay WhatsApp:
-            <strong>{telefonoLegible(sitio.whatsapp)}</strong>.
+            <strong>{telefonoLegible(sitio.whatsapp)}</strong>. Ahí primero te
+            contesta el asistente automático (<a href="#whatsapp">2.8</a>).
           </p>
         )
       }
