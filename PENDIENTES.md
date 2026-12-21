@@ -11,7 +11,13 @@ que la app esté en Google Play para todo el público.
 
 ## Bloquea el lanzamiento
 
-### 1. La ficha de Google Play tiene que estar viva
+### 1. La ficha de Google Play tiene que estar viva: resuelto (21-dic)
+
+La ficha ya es pública (21-dic, 10+ descargas) y `fichaPlayPublica` quedó en
+`true`: los datos estructurados llevan el enlace de descarga. Los enlaces de
+ENLACES.md ya se pueden repartir.
+
+#### Lo que decía antes
 
 **Qué hacer:** cuando Google apruebe la app, abrí esta dirección en un teléfono
 que **no sea el tuyo**:

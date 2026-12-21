@@ -116,7 +116,7 @@ export const sitio = {
    * telefono que no es el tuyo). Mientras sea false, los datos estructurados no
    * llevan downloadUrl.
    */
-  fichaPlayPublica: false,
+  fichaPlayPublica: true,
 
   /** Dias de prueba de Pro, sin tarjeta. Una por persona. */
   diasPrueba: 14,
