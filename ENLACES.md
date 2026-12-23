@@ -34,6 +34,18 @@ Copiá el enlace de la fila que corresponda y pegalo en ese grupo. Nada más.
 | Calcomanía o papelito en el carro | `https://netosmart.com/g/calcomania` |
 | Compañeros, de boca en boca | `https://netosmart.com/g/boca-a-boca` |
 
+## Enlaces directos a Google Play, con etiqueta
+
+Estos van directo a la ficha de Google Play. En Play Console
+(**Estadísticas**, adquisiciones por **fuente UTM**) cada uno sale por
+separado, así se sabe de dónde vino cada instalación.
+
+| Dónde está | Enlace |
+| --- | --- |
+| Botón de Google Play del sitio (va solo, por `/ir/play`) | `https://play.google.com/store/apps/details?id=com.netosmart.app&utm_source=sitio&utm_medium=web&utm_campaign=lanzamiento` |
+| Página de Facebook (campo Sitio web) | `https://play.google.com/store/apps/details?id=com.netosmart.app&utm_source=facebook&utm_medium=pagina&utm_campaign=lanzamiento` |
+| Bio de Instagram | `https://play.google.com/store/apps/details?id=com.netosmart.app&utm_source=instagram&utm_medium=bio&utm_campaign=lanzamiento` |
+
 ## Cómo ver los resultados
 
 1. Entrá a <https://dash.cloudflare.com>.

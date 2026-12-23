@@ -35,6 +35,16 @@ export const sitio = {
     'https://play.google.com/store/apps/details?id=com.netosmart.app',
 
   /**
+   * La misma ficha, con etiqueta, para el boton del sitio (/ir/play). En Play
+   * Console las instalaciones que lleguen por aqui salen como fuente "sitio".
+   * Facebook e Instagram usan sus propios enlaces con etiqueta (ver
+   * ENLACES.md). La direccion sin etiqueta (urlPlayStore) queda para los datos
+   * estructurados y los terminos.
+   */
+  urlPlayStoreSitio:
+    'https://play.google.com/store/apps/details?id=com.netosmart.app&utm_source=sitio&utm_medium=web&utm_campaign=lanzamiento',
+
+  /**
    * Ficha en la App Store de iPhone. PENDIENTE: la version para iPhone
    * todavia no sale.
    *
