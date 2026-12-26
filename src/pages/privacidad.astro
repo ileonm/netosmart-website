@@ -64,7 +64,9 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
           </li>
           <li>
             Tus datos quedan en tu teléfono y en una cuenta que es tuya,
-            protegida para que solo vos los podás leer. No se venden ni se usan
+            protegida para que ninguna otra persona que usa la app la pueda
+            leer. Los administradores de Neto Smart la pueden ver para darte
+            soporte y arreglar problemas. No se venden ni se usan
             para publicidad. Unos pocos servicios externos reciben lo mínimo que
             necesitan, y están todos nombrados abajo.
           </li>
@@ -294,8 +296,18 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
         <li>
           cuáles permisos de la app tenés encendidos o apagados (notificaciones,
           ubicación, lectura automática, mostrarse encima de otras apps, ahorro
-          de batería y alarmas), y cuándo cambian.
+          de batería y alarmas), y cuándo cambian;
         </li>
+        <li>
+          los avisos de la app, como el de empezar turno encima de Uber, DiDi o
+          InDrive, y qué hiciste con ellos (si te conectaste, lo omitiste o lo
+          cerraste);
+        </li>
+        <li>
+          cuándo se abre y se cierra cada turno y desde dónde (el botón, el
+          aviso o el corte de medianoche);
+        </li>
+        <li>si algo tuvo que esperar la señal para guardarse.</li>
       </ul>
       <ul>
         <li>
@@ -371,6 +383,13 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
           Las señales de estado del viaje: si va en camino a recoger, si lleva
           pasajero a bordo, si el viaje se paga en efectivo y si se canceló (lo
           usa para no pedirte que anotés un viaje que no se hizo).
+        </li>
+        <li>
+          Con Pro, en las solicitudes «Ciudad a Ciudad» de InDrive: el precio y
+          las dos direcciones (de dónde a dónde). Como esas solicitudes no dicen
+          los km ni los minutos, las dos direcciones se mandan a nuestro servidor
+          y a Google (ver la <a href="#terceros">sección 10</a>) solo para
+          calcular la distancia y el tiempo de la pastilla. No se guardan.
         </li>
       </ul>
       <p>
@@ -707,6 +726,13 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
         tuyo.
       </p>
       <p>
+        Los <strong>administradores de Neto Smart</strong> sí pueden ver los
+        datos de tu cuenta (tus registros, turnos, reportes, carros y cómo usás
+        la app) para darte soporte, revisar que la app funcione bien y
+        encontrar por qué algo te falló. No los comparten con nadie ni los
+        usan para otra cosa.
+      </p>
+      <p>
         Lo que anotás sin conexión queda en el teléfono y se sincroniza cuando
         vuelve la señal. Todo lo que viaja entre la app y el servidor va
         cifrado.
@@ -778,6 +804,18 @@ import { sitio, paquetesLeidos, telefonoLegible } from '../config/site';
               <td role="cell" data-label="Qué recibe">
                 Lo propio de mostrar un mapa. La dirección corta («Pozos, Santa
                 Ana») la saca el geocodificador de tu teléfono.
+              </td>
+            </tr>
+            <tr role="row">
+              <td role="cell" data-label="Servicio">Google Maps Platform (rutas)</td>
+              <td role="cell" data-label="Para qué">
+                Calcular la distancia y el tiempo de una solicitud «Ciudad a
+                Ciudad» de InDrive, que no los trae, para la pastilla de Pro.
+              </td>
+              <td role="cell" data-label="Qué recibe">
+                Las dos direcciones de la solicitud (de dónde a dónde), por medio
+                de nuestro servidor. Nada más: ni nombres ni tu ubicación. No se
+                guardan.
               </td>
             </tr>
             <tr role="row">
